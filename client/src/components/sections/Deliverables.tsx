@@ -47,7 +47,7 @@ export function Deliverables() {
                 <div className="size-12 bg-white rounded-xl flex items-center justify-center text-slate-900 shadow-sm group-hover:text-primary transition-colors">
                   <item.icon className="size-6" />
                 </div>
-                <span className="text-4xl font-black text-slate-200 group-hover:text-primary/10 transition-colors">
+                <span className="text-4xl font-black text-slate-200/60 group-hover:text-primary/20 transition-colors">
                   {item.number}
                 </span>
               </div>
