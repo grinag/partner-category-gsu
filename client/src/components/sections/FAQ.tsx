@@ -39,7 +39,10 @@ export function FAQ() {
             <div className="p-8 bg-blue-50 rounded-2xl border border-blue-100">
               <h3 className="font-bold text-xl mb-2">Остались вопросы?</h3>
               <p className="text-slate-600 mb-6">Наши специалисты проконсультируют вас бесплатно.</p>
-              <button className="text-primary font-bold flex items-center gap-2 hover:underline">
+              <button 
+                className="text-primary font-bold flex items-center gap-2 hover:underline"
+                onClick={() => window.open('https://wa.me/79220011552', '_blank')}
+              >
                 Задать вопрос менеджеру →
               </button>
             </div>

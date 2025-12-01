@@ -1,47 +1,43 @@
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Phone, Mail, MapPin, Send } from "lucide-react";
+import logo from "@assets/logo-client15-без фона без полей_1764577170528.png";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
   return (
     <footer className="bg-[#1a1f2e] text-white pt-16 pb-8">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           {/* Company Info */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <div className="size-10 rounded-lg bg-white text-[#1a1f2e] flex items-center justify-center font-bold text-xl">
-                K
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="font-bold text-lg tracking-tight">Категория</span>
-                <span className="text-xs text-gray-400 font-medium uppercase tracking-wider">Медработникам</span>
-              </div>
+               <img 
+                src={logo} 
+                alt="Логотип ГСУ" 
+                className="h-16 w-auto object-contain brightness-0 invert" 
+              />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
               Помогаем медицинским специалистам официально получить квалификационную категорию. Полное сопровождение от сбора документов до получения удостоверения.
             </p>
-          </div>
-
-          {/* Quick Links */}
-          <div className="space-y-6">
-            <h3 className="text-lg font-bold uppercase tracking-wider">Меню</h3>
-            <ul className="space-y-4">
-              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Главная</a></li>
-              <li><a href="#about" className="text-gray-400 hover:text-primary transition-colors">О компании</a></li>
-              <li><a href="#services" className="text-gray-400 hover:text-primary transition-colors">Услуги и цены</a></li>
-              <li><a href="#faq" className="text-gray-400 hover:text-primary transition-colors">Вопросы и ответы</a></li>
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div className="space-y-6">
-            <h3 className="text-lg font-bold uppercase tracking-wider">Услуги</h3>
-            <ul className="space-y-4">
-              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Высшая категория</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Первая категория</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Вторая категория</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Срочное оформление</a></li>
-            </ul>
+            
+            <div className="flex gap-4 mt-4">
+               <Button 
+                  variant="outline" 
+                  size="sm" 
+                  className="bg-transparent text-white border-white/20 hover:bg-green-600 hover:text-white hover:border-green-600 gap-2"
+                  onClick={() => window.open('https://wa.me/79220011552', '_blank')}
+               >
+                 WhatsApp
+               </Button>
+               <Button 
+                  variant="outline" 
+                  size="sm" 
+                  className="bg-transparent text-white border-white/20 hover:bg-blue-500 hover:text-white hover:border-blue-500 gap-2"
+                  onClick={() => window.open('https://t.me/dpo_gsu', '_blank')}
+               >
+                 Telegram
+               </Button>
+            </div>
           </div>
 
           {/* Contacts */}
@@ -50,31 +46,35 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-400">
                 <MapPin className="size-5 text-primary shrink-0 mt-0.5" />
-                <span>г. Москва, ул. Ленина 1, офис 305</span>
+                <span>г. Тюмень, ул. Мельникайте 112, стр. 3 БЦ «СОЛАРИС»</span>
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Phone className="size-5 text-primary shrink-0" />
-                <span>8 (800) 555-35-35</span>
+                <a href="tel:88005504048" className="hover:text-white transition-colors">8 (800) 550-40-48</a>
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Mail className="size-5 text-primary shrink-0" />
-                <span>info@medcategory.ru</span>
-              </li>
-              <li className="flex items-center gap-3 text-gray-400">
-                <Clock className="size-5 text-primary shrink-0" />
-                <span>Пн-Пт: 9:00 - 18:00</span>
+                <a href="mailto:info@gsu-prof.ru" className="hover:text-white transition-colors">info@gsu-prof.ru</a>
               </li>
             </ul>
           </div>
+          
+          {/* Menu (Simplified) */}
+           <div className="space-y-6">
+            <h3 className="text-lg font-bold uppercase tracking-wider">Меню</h3>
+            <ul className="space-y-4">
+              <li><a href="#" className="text-gray-400 hover:text-primary transition-colors">Главная</a></li>
+              <li><a href="#stats" className="text-gray-400 hover:text-primary transition-colors">О нас</a></li>
+              <li><a href="#steps" className="text-gray-400 hover:text-primary transition-colors">Этапы работы</a></li>
+              <li><a href="#contacts" className="text-gray-400 hover:text-primary transition-colors">Контакты</a></li>
+            </ul>
+          </div>
+
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-          <p>© 2024 Центр Медицинских Категорий. Все права защищены.</p>
-          <div className="flex gap-6">
-            <a href="#" className="hover:text-white transition-colors">Политика конфиденциальности</a>
-            <a href="#" className="hover:text-white transition-colors">Договор оферты</a>
-          </div>
+          <p>Все права защищены 2024©</p>
         </div>
       </div>
     </footer>

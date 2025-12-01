@@ -33,10 +33,19 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="h-14 px-8 rounded-full text-lg font-bold shadow-xl shadow-primary/20 hover:shadow-primary/30 hover:-translate-y-0.5 transition-all">
+              <Button 
+                size="lg" 
+                className="h-14 px-8 rounded-full text-lg font-bold shadow-xl shadow-primary/20 hover:shadow-primary/30 hover:-translate-y-0.5 transition-all"
+                onClick={() => document.querySelector('#contacts')?.scrollIntoView({ behavior: 'smooth' })}
+              >
                 Бесплатная консультация
               </Button>
-              <Button variant="outline" size="lg" className="h-14 px-8 rounded-full text-lg font-bold border-2">
+              <Button 
+                variant="outline" 
+                size="lg" 
+                className="h-14 px-8 rounded-full text-lg font-bold border-2"
+                onClick={() => document.querySelector('#contacts')?.scrollIntoView({ behavior: 'smooth' })}
+              >
                 Узнать стоимость
               </Button>
             </div>
