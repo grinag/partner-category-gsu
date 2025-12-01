@@ -21,15 +21,15 @@ export function Hero() {
             className="space-y-8"
           >
             <Badge className="bg-blue-100 text-primary hover:bg-blue-100 px-4 py-1.5 text-sm font-semibold rounded-full">
-              Официально и с гарантией
+              Официально и легально
             </Badge>
             
             <h1 className="text-4xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
-              Помощь в получении <span className="text-primary">медицинской категории</span> под ключ
+              Получите категорию <span className="text-primary">легально</span> и без стресса
             </h1>
             
             <p className="text-lg lg:text-xl text-slate-600 leading-relaxed">
-              Сопровождаем на всех этапах: от аудита документов до получения удостоверения. Работаем со всеми регионами РФ. Без отрыва от врачебной практики.
+              Мы берем на себя 90% всей рутины. Готовим полный пакет документов для получения квалификационной категории за 3-5 дней.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">

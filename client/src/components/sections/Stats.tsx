@@ -3,27 +3,27 @@ import { Users, Award, Clock, FileCheck } from "lucide-react";
 const stats = [
   {
     icon: Users,
-    value: "5000+",
-    label: "Врачей получили категорию",
-    description: "С нашей помощью за 5 лет работы"
+    value: "300+",
+    label: "Успешных кейсов",
+    description: "Реальных врачей, получивших категорию"
   },
   {
     icon: FileCheck,
     value: "100%",
-    label: "Гарантия результата",
-    description: "Прописана в договоре"
+    label: "Легально",
+    description: "Только официальный путь"
   },
   {
     icon: Clock,
-    value: "14 дней",
-    label: "Средний срок",
-    description: "Подготовки пакета документов"
+    value: "3-5 дней",
+    label: "Срок подготовки",
+    description: "Самые быстрые сроки на рынке"
   },
   {
     icon: Award,
-    value: "3 категории",
-    label: "Уровни квалификации",
-    description: "Высшая, первая, вторая"
+    value: "72",
+    label: "Региона РФ",
+    description: "Работаем по всей стране"
   }
 ];
 
