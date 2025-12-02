@@ -1,10 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, ArrowRight } from "lucide-react";
-import doctorHero from "@assets/generated_images/professional_female_doctor_smiling_in_a_bright_modern_clinic.png";
+import { CheckCircle2 } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function Hero() {
+  const doctorHero = "/assets/hero-doctor.png";
+
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-white via-blue-50 to-white py-12 lg:py-24">
       {/* Background Abstract Elements */}

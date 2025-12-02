@@ -1,8 +1,9 @@
-import { Phone, Mail, MapPin, Send } from "lucide-react";
-import logo from "@assets/logo-client15-без фона без полей_1764577170528.png";
+import { Phone, Mail, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
+  const logo = "/assets/logo.png";
+  
   return (
     <footer className="bg-[#1a1f2e] text-white pt-16 pb-8">
       <div className="container mx-auto px-4">

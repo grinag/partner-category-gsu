@@ -3,20 +3,10 @@ import { Button } from "@/components/ui/button";
 import { Phone, Menu } from "lucide-react";
 import { useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import logo from "@assets/logo-client15-без фона без полей_1764577170528.png";
-
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/ui/dialog";
-import { ContactForm } from "@/components/sections/ContactForm";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const logo = "/assets/logo.png";
 
   // Helper function for smooth scrolling
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
